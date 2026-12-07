@@ -2,19 +2,21 @@
 
 ValScope++ is a DBMS testing framework built on ValScope's unified SQL query approximation model, combining set-semantic and value-semantic reasoning. It integrates YAML-driven SQL generation, single-candidate mutation, propagation analysis, and database result comparison. DQL testing and the integrated DMLScope workflow share a configurable entry point.
 
-ValScope++ has reported **36 additional bugs**: **20 confirmed**, **2 fixed**, and **14 pending**. These reports are marked **ValScope++** in the `Found by` column.
+## DQL Bug Reports
+
+ValScope++ has reported **36 additional DQL bugs**: **21 confirmed**, **7 fixed**, and **8 pending**. These reports are marked **ValScope++** in the `Found by` column.
 
 The tables also retain the historical reports from the original ValScope README, marked ValScope.
 
-## DuckDB
+### DuckDB
 
 | ID | Issue ID | Status | Found by |
 | --- | --- | --- | --- |
-| 1 | [28338](https://github.com/duckdb/duckdb/issues/28338) | confirmed | **ValScope++** |
-| 2 | [27474](https://github.com/duckdb/duckdb/issues/27474) | confirmed | **ValScope++** |
+| 1 | [28338](https://github.com/duckdb/duckdb/issues/28338) | fixed | **ValScope++** |
+| 2 | [27474](https://github.com/duckdb/duckdb/issues/27474) | fixed | **ValScope++** |
 | 3 | [28372](https://github.com/duckdb/duckdb/issues/28372) | fixed | **ValScope++** |
 
-## MySQL
+### MySQL
 
 | ID | Issue ID | Status | Found by |
 | --- | --- | --- | --- |
@@ -45,13 +47,13 @@ The tables also retain the historical reports from the original ValScope README,
 | 25 | [121645](https://bugs.mysql.com/bug.php?id=121645) | confirmed | **ValScope++** |
 | 26 | [121735](https://bugs.mysql.com/bug.php?id=121735) | confirmed | **ValScope++** |
 
-## MariaDB
+### MariaDB
 
 | ID | Issue ID | Status | Found by |
 | --- | --- | --- | --- |
 | 1 | [33026](https://jira.mariadb.org/browse/MDEV-33026) | confirmed | ValScope |
 | 2 | [33027](https://jira.mariadb.org/browse/MDEV-33027) | confirmed | ValScope |
-| 3 | [37888](https://jira.mariadb.org/browse/MDEV-37888) | confirmed | ValScope |
+| 3 | [37888](https://jira.mariadb.org/browse/MDEV-37888) | fixed | ValScope |
 | 4 | [37891](https://jira.mariadb.org/browse/MDEV-37891) | confirmed | ValScope |
 | 5 | [38032](https://jira.mariadb.org/browse/MDEV-38032) | confirmed | ValScope |
 | 6 | [38052](https://jira.mariadb.org/browse/MDEV-38052) | confirmed | ValScope |
@@ -67,7 +69,7 @@ The tables also retain the historical reports from the original ValScope README,
 | 16 | [MDEV-42150](https://jira.mariadb.org/browse/MDEV-42150) | confirmed | **ValScope++** |
 | 17 | [MDEV-42153](https://jira.mariadb.org/browse/MDEV-42153) | confirmed | **ValScope++** |
 
-## OceanBase
+### OceanBase
 
 | ID | Issue ID | Status | Found by |
 | --- | --- | --- | --- |
@@ -77,9 +79,9 @@ The tables also retain the historical reports from the original ValScope README,
 | 4 | [2326](https://github.com/oceanbase/oceanbase/issues/2326) | confirmed | ValScope |
 | 5 | [2339](https://github.com/oceanbase/oceanbase/issues/2339) | confirmed | ValScope |
 | 6 | [2341](https://github.com/oceanbase/oceanbase/issues/2341) | confirmed | ValScope |
-| 7 | [2340](https://github.com/oceanbase/oceanbase/issues/2340) | pending | ValScope |
+| 7 | [2340](https://github.com/oceanbase/oceanbase/issues/2340) | confirmed | ValScope |
 
-## PERCONA
+### PERCONA
 
 | ID | Issue ID | Status | Found by |
 | --- | --- | --- | --- |
@@ -102,7 +104,7 @@ The tables also retain the historical reports from the original ValScope README,
 | 17 | [PS-12015](https://perconadev.atlassian.net/browse/PS-12015) | pending | **ValScope++** |
 | 18 | [PS-12016](https://perconadev.atlassian.net/browse/PS-12016) | pending | **ValScope++** |
 
-## PolarDB
+### PolarDB
 
 | ID | Issue ID | Status | Found by |
 | --- | --- | --- | --- |
@@ -110,38 +112,101 @@ The tables also retain the historical reports from the original ValScope README,
 | 2 | [246](https://github.com/polardb/polardbx-sql/issues/246) | confirmed | ValScope |
 | 3 | [247](https://github.com/polardb/polardbx-sql/issues/247) | confirmed | ValScope |
 | 4 | [248](https://github.com/polardb/polardbx-sql/issues/248) | confirmed | ValScope |
-| 5 | [249](https://github.com/polardb/polardbx-sql/issues/249) | pending | ValScope |
-| 6 | [250](https://github.com/polardb/polardbx-sql/issues/250) | pending | ValScope |
-| 7 | [251](https://github.com/polardb/polardbx-sql/issues/251) | pending | ValScope |
-| 8 | [252](https://github.com/polardb/polardbx-sql/issues/252) | pending | ValScope |
-| 9 | [253](https://github.com/polardb/polardbx-sql/issues/253) | pending | ValScope |
+| 5 | [249](https://github.com/polardb/polardbx-sql/issues/249) | confirmed | ValScope |
+| 6 | [250](https://github.com/polardb/polardbx-sql/issues/250) | confirmed | ValScope |
+| 7 | [251](https://github.com/polardb/polardbx-sql/issues/251) | confirmed | ValScope |
+| 8 | [252](https://github.com/polardb/polardbx-sql/issues/252) | confirmed | ValScope |
+| 9 | [253](https://github.com/polardb/polardbx-sql/issues/253) | confirmed | ValScope |
 | 10 | [254](https://github.com/polardb/polardbx-sql/issues/254) | confirmed | ValScope |
 | 11 | [255](https://github.com/polardb/polardbx-sql/issues/255) | confirmed | ValScope |
 | 12 | [256](https://github.com/polardb/polardbx-sql/issues/256) | confirmed | ValScope |
-| 13 | [298](https://github.com/polardb/polardbx-sql/issues/298) | pending | **ValScope++** |
-| 14 | [299](https://github.com/polardb/polardbx-sql/issues/299) | pending | **ValScope++** |
-| 15 | [300](https://github.com/polardb/polardbx-sql/issues/300) | pending | **ValScope++** |
-| 16 | [301](https://github.com/polardb/polardbx-sql/issues/301) | pending | **ValScope++** |
-| 17 | [302](https://github.com/polardb/polardbx-sql/issues/302) | pending | **ValScope++** |
-| 18 | [303](https://github.com/polardb/polardbx-sql/issues/303) | pending | **ValScope++** |
+| 13 | [298](https://github.com/polardb/polardbx-sql/issues/298) | confirmed | **ValScope++** |
+| 14 | [299](https://github.com/polardb/polardbx-sql/issues/299) | confirmed | **ValScope++** |
+| 15 | [300](https://github.com/polardb/polardbx-sql/issues/300) | confirmed | **ValScope++** |
+| 16 | [301](https://github.com/polardb/polardbx-sql/issues/301) | confirmed | **ValScope++** |
+| 17 | [302](https://github.com/polardb/polardbx-sql/issues/302) | confirmed | **ValScope++** |
+| 18 | [303](https://github.com/polardb/polardbx-sql/issues/303) | confirmed | **ValScope++** |
 
-## TIDB
+### TIDB
 
 | ID | Issue ID | Status | Found by |
 | --- | --- | --- | --- |
 | 1 | [63643](https://github.com/pingcap/tidb/issues/63643) | confirmed | ValScope |
-| 2 | [64445](https://github.com/pingcap/tidb/issues/64445) | pending | ValScope |
-| 3 | [64451](https://github.com/pingcap/tidb/issues/64451) | pending | ValScope |
-| 4 | [64453](https://github.com/pingcap/tidb/issues/64452) | pending | ValScope |
-| 5 | [64454](https://github.com/pingcap/tidb/issues/64654) | pending | ValScope |
-| 6 | [72925](https://github.com/pingcap/tidb/issues/72925) | confirmed | **ValScope++** |
+| 2 | [64445](https://github.com/pingcap/tidb/issues/64445) | confirmed | ValScope |
+| 3 | [64451](https://github.com/pingcap/tidb/issues/64451) | confirmed | ValScope |
+| 4 | [64453](https://github.com/pingcap/tidb/issues/64452) | confirmed | ValScope |
+| 5 | [64454](https://github.com/pingcap/tidb/issues/64654) | confirmed | ValScope |
+| 6 | [72925](https://github.com/pingcap/tidb/issues/72925) | fixed | **ValScope++** |
 | 7 | [72928](https://github.com/pingcap/tidb/issues/72928) | confirmed | **ValScope++** |
 | 8 | [72929](https://github.com/pingcap/tidb/issues/72929) | confirmed | **ValScope++** |
 | 9 | [72930](https://github.com/pingcap/tidb/issues/72930) | confirmed | **ValScope++** |
 | 10 | [72931](https://github.com/pingcap/tidb/issues/72931) | confirmed | **ValScope++** |
 | 11 | [72932](https://github.com/pingcap/tidb/issues/72932) | confirmed | **ValScope++** |
-| 12 | [72936](https://github.com/pingcap/tidb/issues/72936) | confirmed | **ValScope++** |
+| 12 | [72936](https://github.com/pingcap/tidb/issues/72936) | fixed | **ValScope++** |
 | 13 | [72937](https://github.com/pingcap/tidb/issues/72937) | fixed | **ValScope++** |
-| 14 | [72939](https://github.com/pingcap/tidb/issues/72939) | confirmed | **ValScope++** |
+| 14 | [72939](https://github.com/pingcap/tidb/issues/72939) | fixed | **ValScope++** |
+
+## DML Bug Reports
+
+### DuckDB
+
+| ID | Issue ID | Status | Found by |
+| --- | --- | --- | --- |
+| 1 | [21609](https://github.com/duckdb/duckdb/issues/21609) | fixed | **ValScope++** |
+
+### MySQL
+
+| ID | Issue ID | Status | Found by |
+| --- | --- | --- | --- |
+| 1 | [120047](https://bugs.mysql.com/bug.php?id=120047) | confirmed | **ValScope++** |
+| 2 | [120056](https://bugs.mysql.com/bug.php?id=120056) | confirmed | **ValScope++** |
+| 3 | [120057](https://bugs.mysql.com/bug.php?id=120057) | confirmed | **ValScope++** |
+| 4 | [120058](https://bugs.mysql.com/bug.php?id=120058) | confirmed | **ValScope++** |
+| 5 | [120203](https://bugs.mysql.com/bug.php?id=120203) | confirmed | **ValScope++** |
+
+### MariaDB
+
+| ID | Issue ID | Status | Found by |
+| --- | --- | --- | --- |
+| 1 | [MDEV-39065](https://jira.mariadb.org/browse/MDEV-39065) | confirmed | **ValScope++** |
+| 2 | [MDEV-39097](https://jira.mariadb.org/browse/MDEV-39097) | confirmed | **ValScope++** |
+| 3 | [MDEV-39144](https://jira.mariadb.org/browse/MDEV-39144) | confirmed | **ValScope++** |
+
+### MonetDB
+
+| ID | Issue ID | Status | Found by |
+| --- | --- | --- | --- |
+| 1 | [7891](https://github.com/MonetDB/MonetDB/issues/7891) | fixed | **ValScope++** |
+| 2 | [7888](https://github.com/MonetDB/MonetDB/issues/7888) | confirmed | **ValScope++** |
+| 3 | [7889](https://github.com/MonetDB/MonetDB/issues/7889) | fixed | **ValScope++** |
+| 4 | [7890](https://github.com/MonetDB/MonetDB/issues/7890) | fixed | **ValScope++** |
+| 5 | [7897](https://github.com/MonetDB/MonetDB/issues/7897) | fixed | **ValScope++** |
+| 6 | [7912](https://github.com/MonetDB/MonetDB/issues/7912) | fixed | **ValScope++** |
+| 7 | [7913](https://github.com/MonetDB/MonetDB/issues/7913) | fixed | **ValScope++** |
+| 8 | [7914](https://github.com/MonetDB/MonetDB/issues/7914) | fixed | **ValScope++** |
+| 9 | [7915](https://github.com/MonetDB/MonetDB/issues/7915) | fixed | **ValScope++** |
+
+### Percona
+
+| ID | Issue ID | Status | Found by |
+| --- | --- | --- | --- |
+| 1 | [PS-10877](https://perconadev.atlassian.net/browse/PS-10877) | confirmed | **ValScope++** |
+| 2 | [PS-10878](https://perconadev.atlassian.net/browse/PS-10878) | confirmed | **ValScope++** |
+| 3 | [PS-10879](https://perconadev.atlassian.net/browse/PS-10879) | confirmed | **ValScope++** |
+| 4 | [PS-10906](https://perconadev.atlassian.net/browse/PS-10906) | confirmed | **ValScope++** |
+| 5 | [PS-11008](https://perconadev.atlassian.net/browse/PS-11008) | confirmed | **ValScope++** |
+
+### PolarDB
+
+| ID | Issue ID | Status | Found by |
+| --- | --- | --- | --- |
+| 1 | [304](https://github.com/polardb/polardbx-sql/issues/304) | confirmed | **ValScope++** |
+
+### TiDB
+
+| ID | Issue ID | Status | Found by |
+| --- | --- | --- | --- |
+| 1 | [67018](https://github.com/pingcap/tidb/issues/67018) | confirmed | **ValScope++** |
+| 2 | [67019](https://github.com/pingcap/tidb/issues/67019) | confirmed | **ValScope++** |
 
 ## How to Run
