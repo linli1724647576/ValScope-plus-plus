@@ -4,9 +4,9 @@ ValScope++ is a DBMS testing framework built on ValScope's unified SQL query app
 
 ## DQL Bug Reports
 
-ValScope++ has reported **36 additional DQL bugs**: **21 confirmed**, **7 fixed**, and **8 pending**. These reports are marked **ValScope++** in the `Found by` column.
+ValScope++ has reported **36 additional DQL bugs**: **29 confirmed**, **7 fixed**, and **0 pending**. These reports are marked **ValScope++** in the `Found by` column.
 
-The tables also retain the historical reports from the original ValScope README, marked ValScope.
+The tables also retain the historical reports from the original ValScope README, marked ValScope. For all 103 DQL reports and their corresponding mutation rules, see [Bug triggering rules](trigger%20bug%20rules.md).
 
 ### DuckDB
 
@@ -95,14 +95,14 @@ The tables also retain the historical reports from the original ValScope README,
 | 8 | [10304](https://perconadev.atlassian.net/browse/PS-10304) | confirmed | ValScope |
 | 9 | [10305](https://perconadev.atlassian.net/browse/PS-10305) | confirmed | ValScope |
 | 10 | [10252](https://perconadev.atlassian.net/browse/PS-10252) | confirmed | ValScope |
-| 11 | [PS-12009](https://perconadev.atlassian.net/browse/PS-12009) | pending | **ValScope++** |
-| 12 | [PS-12010](https://perconadev.atlassian.net/browse/PS-12010) | pending | **ValScope++** |
-| 13 | [PS-12011](https://perconadev.atlassian.net/browse/PS-12011) | pending | **ValScope++** |
-| 14 | [PS-12012](https://perconadev.atlassian.net/browse/PS-12012) | pending | **ValScope++** |
-| 15 | [PS-12013](https://perconadev.atlassian.net/browse/PS-12013) | pending | **ValScope++** |
-| 16 | [PS-12014](https://perconadev.atlassian.net/browse/PS-12014) | pending | **ValScope++** |
-| 17 | [PS-12015](https://perconadev.atlassian.net/browse/PS-12015) | pending | **ValScope++** |
-| 18 | [PS-12016](https://perconadev.atlassian.net/browse/PS-12016) | pending | **ValScope++** |
+| 11 | [PS-12009](https://perconadev.atlassian.net/browse/PS-12009) | confirmed | **ValScope++** |
+| 12 | [PS-12010](https://perconadev.atlassian.net/browse/PS-12010) | confirmed | **ValScope++** |
+| 13 | [PS-12011](https://perconadev.atlassian.net/browse/PS-12011) | confirmed | **ValScope++** |
+| 14 | [PS-12012](https://perconadev.atlassian.net/browse/PS-12012) | confirmed | **ValScope++** |
+| 15 | [PS-12013](https://perconadev.atlassian.net/browse/PS-12013) | confirmed | **ValScope++** |
+| 16 | [PS-12014](https://perconadev.atlassian.net/browse/PS-12014) | confirmed | **ValScope++** |
+| 17 | [PS-12015](https://perconadev.atlassian.net/browse/PS-12015) | confirmed | **ValScope++** |
+| 18 | [PS-12016](https://perconadev.atlassian.net/browse/PS-12016) | confirmed | **ValScope++** |
 
 ### PolarDB
 
@@ -171,20 +171,6 @@ The tables also retain the historical reports from the original ValScope README,
 | 1 | [MDEV-39065](https://jira.mariadb.org/browse/MDEV-39065) | confirmed | **ValScope++** |
 | 2 | [MDEV-39097](https://jira.mariadb.org/browse/MDEV-39097) | confirmed | **ValScope++** |
 | 3 | [MDEV-39144](https://jira.mariadb.org/browse/MDEV-39144) | confirmed | **ValScope++** |
-
-### MonetDB
-
-| ID | Issue ID | Status | Found by |
-| --- | --- | --- | --- |
-| 1 | [7891](https://github.com/MonetDB/MonetDB/issues/7891) | fixed | **ValScope++** |
-| 2 | [7888](https://github.com/MonetDB/MonetDB/issues/7888) | confirmed | **ValScope++** |
-| 3 | [7889](https://github.com/MonetDB/MonetDB/issues/7889) | fixed | **ValScope++** |
-| 4 | [7890](https://github.com/MonetDB/MonetDB/issues/7890) | fixed | **ValScope++** |
-| 5 | [7897](https://github.com/MonetDB/MonetDB/issues/7897) | fixed | **ValScope++** |
-| 6 | [7912](https://github.com/MonetDB/MonetDB/issues/7912) | fixed | **ValScope++** |
-| 7 | [7913](https://github.com/MonetDB/MonetDB/issues/7913) | fixed | **ValScope++** |
-| 8 | [7914](https://github.com/MonetDB/MonetDB/issues/7914) | fixed | **ValScope++** |
-| 9 | [7915](https://github.com/MonetDB/MonetDB/issues/7915) | fixed | **ValScope++** |
 
 ### Percona
 
