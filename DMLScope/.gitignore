@@ -1,0 +1,13 @@
+**/__pycache__/
+**/bug/
+**/env-sql/
+**/.venv/
+**/.idea/
+**/.vscode/
+**/env-sql/
+**/tmp_bug_reports/
+**/tmp*
+**/runtime
+# Keep project tools in version control; their generated logs remain local.
+/tools/*.log
+docker/oracle/.env
