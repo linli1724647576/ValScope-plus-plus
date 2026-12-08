@@ -4,15 +4,18 @@ ValScope++ tests SELECT queries using ValScope's set-semantic and value-semantic
 
 ## How to run
 
-From this directory in a POSIX shell (Linux or WSL), with a running local Docker Engine and internet access for the first image build, use
+1. **Run ValScope++.** From this directory in Linux or WSL, with Docker running, run the command below. Use `sh run.sh --help` to list supported dialects.
 
-```sh
-sh run.sh --dialect mysql
-```
+   ```sh
+   sh run.sh --dialect mysql
+   ```
 
-Available dialects: alisql, cratedb, duckdb, mariadb, monetdb, mysql, oceanbase, percona, polardb, postgres, sqlite, tidb, virtuoso, vitess. On Windows, run the command inside a WSL shell with Docker access.
+2. **Check for mismatches.** Set `run_dir` to the path printed after `Run output:`. Each matching line is a comparison that violated the expected relation between the original and mutated query results.
 
-The shell script builds the Python runner image and installs its dependencies inside the image. For server dialects it pulls the selected database image, creates a private Docker network and a new database container, and waits for a SQL query to succeed. The runner uses the local Docker socket for database recovery and administration. Embedded databases run inside the runner container. At exit the script removes the run containers and network. Results are saved under `generated_sql/<dialect>/<run-id>/`. The DQL run uses the duration and query count in `main.py` (24 hours and 1,000 queries per round by default).
+   ```sh
+   run_dir='/path/from/Run output'
+   grep -F '"status": "failed"' "$run_dir"/round*/results.jsonl
+   ```
 
 ## DQL Bug Reports
 

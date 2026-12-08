@@ -6,15 +6,20 @@ Database settings are defined in [the dialect configuration](init_env/core/diale
 
 ## How to run
 
-From this directory in a POSIX shell (Linux or WSL), with a running local Docker Engine and internet access for the first image build, use
+1. **Run ValScope++ on DML.** From this directory in Linux or WSL, with Docker running, run the command below. Use `sh run.sh --help` to list supported dialects.
 
-```sh
-sh run.sh --dialect duckdb
-```
+   ```sh
+   sh run.sh --dialect duckdb
+   ```
 
-Available dialects: duckdb, mariadb, monetdb, mysql, oceanbase, oracle, percona, polardb, postgres, tidb. On Windows, run the command inside a WSL shell with Docker access.
+2. **Check for mismatches.** Set `run_dir` to the path printed after `Run output:`. Each entry shows the original and mutated statements and the comparison detail. The log is created when the first mismatch is recorded.
 
-The shell script builds the Python runner image and installs its dependencies inside the image. For server dialects it pulls the selected database image, creates a private Docker network and a new database container, and waits for a SQL query to succeed. The runner uses the local Docker socket for database recovery and administration. Embedded databases run inside the runner container. At exit the script removes the run containers and network. Results are saved under `generated_sql/<dialect>/<run-id>/`. The DML run executes one round and writes SQL files to `rounds/` and findings to `bug/` within the run directory.
+   ```sh
+   run_dir='/path/from/Run output'
+   if [ -f "$run_dir/bug/total_bug.log" ]; then
+       cat "$run_dir/bug/total_bug.log"
+   fi
+   ```
 
 ## DML Bug Reports
 
