@@ -1,18 +1,23 @@
 # ValScope++ on DML
 
-ValScope++ on DML tests INSERT, UPDATE, and DELETE statements. It builds a test database, generates original and mutated statements, and compares the effects of executing each pair to detect logic bugs.
-
-Database settings are defined in [the dialect configuration](init_env/core/dialect.py). OceanBase, PostgreSQL, and Oracle connection settings can be supplied through environment variables with the prefix `VALSCOPE_DML_`.
+ValScope++ on DML applies ValScope's unified SQL query approximation model to test how a DBMS executes `INSERT`, `UPDATE`, and `DELETE` statements. It generates a test database and pairs each original statement with a mutation whose expected effect is known. It executes the two statements independently and checks whether the sets of rows they match or change satisfy the expected relationship: equality for an equivalent mutation, a subset for an under-approximation, or a superset for an over-approximation.
 
 ## How to run
 
-1. **Run ValScope++ on DML.** From this directory in Linux or WSL, with Docker running, run the command below. Use `sh run.sh --help` to list supported dialects.
+1. **Run ValScope++ on DML.** From the repository root in Linux or WSL, with Docker running, run the command below. Use `sh run.sh --help` to list supported dialects.
 
    ```sh
+   cd "ValScope++ on DML"
    sh run.sh --dialect duckdb
    ```
 
-2. **Check for mismatches.** For DuckDB, open `generated_sql/duckdb/<run-id>/bug/total_bug.log`. The script prints the run directory at startup. The log is created when the first mismatch is recorded.
+2. **Check for mismatches.**
+
+   Show recorded mismatches from all DuckDB runs:
+
+   ```sh
+   cat generated_sql/duckdb/run-*/bug/total_bug.log
+   ```
 
 ## DML Bug Reports
 

@@ -4,13 +4,18 @@ ValScope++ tests SELECT queries using ValScope's set-semantic and value-semantic
 
 ## How to run
 
-1. **Run ValScope++.** From this directory in Linux or WSL, with Docker running, run the command below. Use `sh run.sh --help` to list supported dialects.
+1. **Run ValScope++.** 
 
    ```sh
+   cd ValScope++
    sh run.sh --dialect mysql
    ```
 
-2. **Check for mismatches.** For MySQL, open `invalid_mutation/MYSQL/Mutator_MYSQL_invalid_mutations.log`. Each mismatch is appended to this log with the round directory, original SQL, mutated SQL, and both result sets.
+2. **Check for mismatches.**
+
+   ```sh
+   cat invalid_mutation/MYSQL/Mutator_MYSQL_invalid_mutations.log
+   ```
 
 ## DQL Bug Reports
 
