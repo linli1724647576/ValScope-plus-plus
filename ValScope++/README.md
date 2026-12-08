@@ -10,12 +10,7 @@ ValScope++ tests SELECT queries using ValScope's set-semantic and value-semantic
    sh run.sh --dialect mysql
    ```
 
-2. **Check for mismatches.** Set `run_dir` to the path printed after `Run output:`. Each matching line is a comparison that violated the expected relation between the original and mutated query results.
-
-   ```sh
-   run_dir='/path/from/Run output'
-   grep -F '"status": "failed"' "$run_dir"/round*/results.jsonl
-   ```
+2. **Check for mismatches.** For MySQL, open `invalid_mutation/MYSQL/Mutator_MYSQL_invalid_mutations.log`. Each mismatch is appended to this log with the round directory, original SQL, mutated SQL, and both result sets.
 
 ## DQL Bug Reports
 

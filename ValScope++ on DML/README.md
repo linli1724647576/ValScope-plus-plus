@@ -12,14 +12,7 @@ Database settings are defined in [the dialect configuration](init_env/core/diale
    sh run.sh --dialect duckdb
    ```
 
-2. **Check for mismatches.** Set `run_dir` to the path printed after `Run output:`. Each entry shows the original and mutated statements and the comparison detail. The log is created when the first mismatch is recorded.
-
-   ```sh
-   run_dir='/path/from/Run output'
-   if [ -f "$run_dir/bug/total_bug.log" ]; then
-       cat "$run_dir/bug/total_bug.log"
-   fi
-   ```
+2. **Check for mismatches.** For DuckDB, open `generated_sql/duckdb/<run-id>/bug/total_bug.log`. The script prints the run directory at startup. The log is created when the first mismatch is recorded.
 
 ## DML Bug Reports
 
