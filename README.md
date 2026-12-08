@@ -4,9 +4,7 @@ ValScope++ is a DBMS testing framework built on ValScope's unified SQL query app
 
 ## DQL Bug Reports
 
-ValScope++ has reported **36 additional DQL bugs**: **29 confirmed**, **7 fixed**, and **0 pending**. These reports are marked **ValScope++** in the `Found by` column.
-
-The tables also retain the historical reports from the original ValScope README, marked ValScope. For all 103 DQL reports and their corresponding mutation rules, see [Bug triggering rules](dql_bug_trigger_rules.md).
+ValScope++ has reported **36 additional DQL bugs**: **29 confirmed**, **7 fixed**, and **0 pending**.  These reports are marked **ValScope++** in the `Found by` column.
 
 ### DuckDB
 
