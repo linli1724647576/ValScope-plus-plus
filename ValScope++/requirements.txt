@@ -1,0 +1,5 @@
+PyYAML>=6.0
+pymysql[rsa]>=1.1.0
+psycopg2-binary>=2.9.9
+duckdb==1.5.6
+pymonetdb>=1.9.0,<2
