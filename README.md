@@ -193,4 +193,3 @@ ValScope++ has reported **36 additional DQL bugs**: **29 confirmed**, **7 fixed*
 | 1 | [67018](https://github.com/pingcap/tidb/issues/67018) | confirmed | **ValScope++** |
 | 2 | [67019](https://github.com/pingcap/tidb/issues/67019) | confirmed | **ValScope++** |
 
-## How to Run
