@@ -77,7 +77,7 @@ ValScope++ has reported **36 additional DQL bugs**: **29 confirmed**, **7 fixed*
 | 4 | [2326](https://github.com/oceanbase/oceanbase/issues/2326) | confirmed | ValScope |
 | 5 | [2339](https://github.com/oceanbase/oceanbase/issues/2339) | confirmed | ValScope |
 | 6 | [2341](https://github.com/oceanbase/oceanbase/issues/2341) | confirmed | ValScope |
-| 7 | [2340](https://github.com/oceanbase/oceanbase/issues/2340) | confirmed | ValScope |
+| 7 | [2340](https://github.com/oceanbase/oceanbase/issues/2340) | pending | ValScope |
 
 ### PERCONA
 
@@ -130,10 +130,10 @@ ValScope++ has reported **36 additional DQL bugs**: **29 confirmed**, **7 fixed*
 | ID | Issue ID | Status | Found by |
 | --- | --- | --- | --- |
 | 1 | [63643](https://github.com/pingcap/tidb/issues/63643) | confirmed | ValScope |
-| 2 | [64445](https://github.com/pingcap/tidb/issues/64445) | confirmed | ValScope |
-| 3 | [64451](https://github.com/pingcap/tidb/issues/64451) | confirmed | ValScope |
-| 4 | [64453](https://github.com/pingcap/tidb/issues/64452) | confirmed | ValScope |
-| 5 | [64454](https://github.com/pingcap/tidb/issues/64654) | confirmed | ValScope |
+| 2 | [64445](https://github.com/pingcap/tidb/issues/64445) | pending | ValScope |
+| 3 | [64451](https://github.com/pingcap/tidb/issues/64451) | pending | ValScope |
+| 4 | [64453](https://github.com/pingcap/tidb/issues/64452) | pending | ValScope |
+| 5 | [64454](https://github.com/pingcap/tidb/issues/64654) | pending | ValScope |
 | 6 | [72925](https://github.com/pingcap/tidb/issues/72925) | fixed | **ValScope++** |
 | 7 | [72928](https://github.com/pingcap/tidb/issues/72928) | confirmed | **ValScope++** |
 | 8 | [72929](https://github.com/pingcap/tidb/issues/72929) | confirmed | **ValScope++** |
