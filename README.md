@@ -132,8 +132,8 @@ ValScope++ has reported **36 additional DQL bugs**: **29 confirmed**, **7 fixed*
 | 1 | [63643](https://github.com/pingcap/tidb/issues/63643) | confirmed | ValScope |
 | 2 | [64445](https://github.com/pingcap/tidb/issues/64445) | pending | ValScope |
 | 3 | [64451](https://github.com/pingcap/tidb/issues/64451) | pending | ValScope |
-| 4 | [64453](https://github.com/pingcap/tidb/issues/64452) | pending | ValScope |
-| 5 | [64454](https://github.com/pingcap/tidb/issues/64654) | pending | ValScope |
+| 4 | [64452](https://github.com/pingcap/tidb/issues/64452) | pending | ValScope |
+| 5 | [64654](https://github.com/pingcap/tidb/issues/64654) | pending | ValScope |
 | 6 | [72925](https://github.com/pingcap/tidb/issues/72925) | fixed | **ValScope++** |
 | 7 | [72928](https://github.com/pingcap/tidb/issues/72928) | confirmed | **ValScope++** |
 | 8 | [72929](https://github.com/pingcap/tidb/issues/72929) | confirmed | **ValScope++** |
