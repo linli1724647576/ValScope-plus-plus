@@ -109,7 +109,7 @@ Transforming C1 into C2 achieves the over-approximation; the inverse achieves th
 | 4 | [2326](https://github.com/oceanbase/oceanbase/issues/2326) | confirmed | rule21 |
 | 5 | [2339](https://github.com/oceanbase/oceanbase/issues/2339) | confirmed | rule3 |
 | 6 | [2341](https://github.com/oceanbase/oceanbase/issues/2341) | confirmed | rule3 |
-| 7 | [2340](https://github.com/oceanbase/oceanbase/issues/2340) | confirmed | rule3 |
+| 7 | [2340](https://github.com/oceanbase/oceanbase/issues/2340) | pending | rule3 |
 
 ### PERCONA
 
@@ -162,10 +162,10 @@ Transforming C1 into C2 achieves the over-approximation; the inverse achieves th
 | ID   | Issue ID | Status    | Rule (from mutation.md) |
 | ---- | -------- | --------- | --------------------------- |
 | 1 | [63643](https://github.com/pingcap/tidb/issues/63643) | confirmed | rule19 |
-| 2 | [64445](https://github.com/pingcap/tidb/issues/64445) | confirmed | rule2 |
-| 3 | [64451](https://github.com/pingcap/tidb/issues/64451) | confirmed | rule5 |
-| 4 | [64453](https://github.com/pingcap/tidb/issues/64452) | confirmed | rule1 |
-| 5 | [64454](https://github.com/pingcap/tidb/issues/64654) | confirmed | rule20 |
+| 2 | [64445](https://github.com/pingcap/tidb/issues/64445) | pending | rule2 |
+| 3 | [64451](https://github.com/pingcap/tidb/issues/64451) | pending | rule5 |
+| 4 | [64452](https://github.com/pingcap/tidb/issues/64452) | pending | rule1 |
+| 5 | [64654](https://github.com/pingcap/tidb/issues/64654) | pending | rule20 |
 | 6 | [72925](https://github.com/pingcap/tidb/issues/72925) | fixed | rule2 |
 | 7 | [72928](https://github.com/pingcap/tidb/issues/72928) | confirmed | rule2 |
 | 8 | [72929](https://github.com/pingcap/tidb/issues/72929) | confirmed | rule24 |
