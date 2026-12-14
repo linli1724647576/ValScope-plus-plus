@@ -1,5 +1,5 @@
 # ValScope++: Mutation Rule Statistics and Bug Triggering Analysis
-This document provides a detailed analysis of the mutation rules associated with 103 confirmed or fixed DQL bugs reported by ValScope and ValScope++ across seven DBMSs.
+This document provides a detailed analysis of the mutation rules associated with 98 confirmed or fixed DQL bugs reported by ValScope and ValScope++ across seven DBMSs.
 
 Specifically, it includes:
 (1) the full list of 26 mutation rules categorized by semantic type;
